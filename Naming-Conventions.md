@@ -56,5 +56,5 @@ procedure_id
 sequence_id
 device_id
 postprocess_id (optional)
-record_id (only set once recorded)
+record_id (only set once the recording is completed)
 ```
