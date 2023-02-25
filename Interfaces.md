@@ -9,29 +9,28 @@ This chapter defines all interfaces of the ScanHub platform to communicate with 
 **Payload:**
 ```
 {
-   "sequence": { 
-      "id": #,
-      "parameters": {
-         "name": "value",
+  "id": "string",
+  "records": [
+    {
+      "id": "string",
+      "sequence": {
+        "id": "string",
+        "parameters": {}
       },
-   },
-   "device": {
-      "id": "#",
-      "command": "start/stop",
-      "options": "str",
-   },
-   "processing": {
-      "id": "#",
-      "parameters": {
-         "name": "value",
+      "device": {
+        "id": "string"
       },
-   },
+      "processing": {
+        "id": "string",
+        "parameters": {}
+      }
+    }
+  ]
 }
 ```
 
-**Response:** ```201``` 
+**Response:** ```201 CREATED``` 
 ```
-CREATED
 {
    "planId": "recordId",
 }
@@ -53,95 +52,70 @@ CREATED
   "device": {
     "id": "string"
   },
-  "processing": {
+  "workflow": {
     "id": "string",
     "parameters": {}
   }
 ```
 
-**Response:** ```201 OK```
+**Response:** ```201 CREATED```
 ```
 {
-"Record ID"
+    "record_id"
 }
 ```
 
+## Stop Record
 
-## Acquisition Status/Progress
-
-**Endpoint:** ```POST /```
+**Endpoint:** ```POST /stop-record/{record_id}```
 
 **Payload:**
 ```
 {
-   "recordId": "#",
-   "progress": "value"
+   "record_id"
 }
 ```
 
 **Response:**
 ```
 200 OK
-{
-}
 ```
 
-**Endpoint:** ```GET /```
+## Status
+
+**Endpoint:** ```GET /status/{record_id}```
 
 **Request:**
 ```
+
+```
+
+**Response:** ```201 CREATED```
+``` 
 {
-   "jobId": "#",
+  "id": "string",
+  "status": "string"
 }
 ```
 
-**Response:**
-```
-200 OK
-{
-   "progress": "value",
-}
-```
+## Status
 
-## Acquisition Complete
-
-**Endpoint:** ```POST /```
+**Endpoint:** ```GET /status/{record_id}```
 
 **Payload:**
 ```
+"record_id"
+```
+
+**Response:** ```200 OK```
+```
 {
-   "recordId": "#",
-   "upload": {
-      "type": "rawData",
-      "data": <rawData>
-   }
+  "id": "string",
+  "status": "string"
 }
 ```
 
-**Response:**
-```
-201 CREATED
-{
-}
-```
 
-## Post-Processing
-
-**Endpoint:** ```POST /```
-
-**Payload:**
-```
-{
-   "recordId": "#",
-}
-```
-
-**Response:**
-```
-201 CREATED
-{
-}
-```
 
 
 # Manager
