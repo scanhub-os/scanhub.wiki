@@ -1,32 +1,36 @@
-# Payloads
-
-### 1. Scanner Control
+# 1. Scanner Control
 
 Endpoint: ```POST /```
 
 Payload:
 ```
 {
- seq: {
-  id: #
-  parameters: {
-   name: value
+"seq": {
+  "id": "#"
+  "parameters": {
+   "name": "value"
   }
  }
- device: {
-  id: #
-  command: start/stop
-  options: str
+ "device": {
+  "id": "#"
+  "command": "start/stop"
+  "options": "str"
  }
- processing: {
-  id: #
-  parameters: {
-   name: value
+ "processing": {
+  "id": "#"
+  "parameters": {
+   "name": "value"
   }
  }
 }
 ```
-Return: ```code```
+Response: 
+```
+201 OK
+{
+ "planId": "recordId"
+}
+```
 
 
 ### 2. Post Job Return
