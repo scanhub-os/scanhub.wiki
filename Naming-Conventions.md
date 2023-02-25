@@ -1,26 +1,23 @@
 # Docker Container
 
-**Format**
+Docker container names start with a prefix which describes the modality (e.g. mri, meg, eeg, ct, etc.) of the corresponding service/container. If a service is generic and independent of a certain modality, it is designated by the prefix "sh" for ScanHub. 
+Database container have another tag "db" which follows the modality prefix.
 
-_modality_-_type_-_name_
+The prefix section is followed by a meaningful and short container/service name. If a service/container controls other services, it is designated by a "manager" appendix. 
 
-Modality and types are defined below, the name should be meaningful and short
+### Examples
 
-**Modalities**
-* mri
-* meg
-* ct
-* ...
+MRI scanner control container:
+_mri-scan-manager_
 
-If the the container is generic, we use the acronym _sh_ for ScanHub.
+Database for mri records:
+_mri-db-records_
 
-**Types**
-* srvc: Services are defined as a small functional unit of ScanHub
-* mngr: Managers are core-services of ScanHub and control/observe services
-* db: Database 
+MRI reconstruction:
+_mri-cartesian-reco_
 
 
-# Data Description
+# Description of Entities
 
 ### Exam
 
