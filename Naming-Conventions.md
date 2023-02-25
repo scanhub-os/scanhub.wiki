@@ -7,7 +7,7 @@ The prefix section is followed by a meaningful and short container/service name.
 
 Thus in total there are four requirements: Modality tag, database tag if applicable, name and manager tag if applicable
 
-```<modality>-<(optional) db-tag>-<name>-<(optional) manager>```
+```<modality>-<db(optional)>-<name>-<manager(optional)>```
 
 ### Examples
 
