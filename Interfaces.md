@@ -81,24 +81,21 @@ This chapter defines all interfaces of the ScanHub platform to communicate with 
 200 OK
 ```
 
-## Status
+## Set Status
 
 **Endpoint:** ```POST /status/{record_id}```
 
 **Request:**
 ```
-
-```
-
-**Response:** ```201 CREATED```
-``` 
 {
   "id": "string",
   "status": "string"
 }
 ```
 
-## Status
+**Response:** ```201 CREATED```
+
+## Get Status
 
 **Endpoint:** ```GET /status/{record_id}```
 
