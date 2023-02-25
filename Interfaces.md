@@ -83,7 +83,7 @@ This chapter defines all interfaces of the ScanHub platform to communicate with 
 
 ## Status
 
-**Endpoint:** ```GET /status/{record_id}```
+**Endpoint:** ```POST /status/{record_id}```
 
 **Request:**
 ```
