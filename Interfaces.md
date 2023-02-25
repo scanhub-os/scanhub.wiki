@@ -143,11 +143,13 @@ Endpoints:
 * ```GET /workflows/list```: returns a list of all workflows
 * ```GET /workflows/<workflowID>```: returns a workflow
 
-# Device Manager
+
+## Device Manager
 
 **Endpoints**:
 * ```GET /list```: returns a list of all devices
 * ```GET /<deviceID>```: returns single device
+
 
 ## MRI Sequence Manager
 
@@ -156,6 +158,7 @@ Endpoints:
 * ```GET /<sequenceID>```: return sequence with ```<sequenceID>``` that may also contain parameters
 * ```GET /compile```: Compile sequence (generate .seq file), parameter definition in record as payload
 * ```POST /upload```: Upload .seq file with ```compiled=True``` flag
+
 
 ## Exam Manager
 
