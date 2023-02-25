@@ -5,16 +5,20 @@ Database container have another tag "db" which follows the modality prefix.
 
 The prefix section is followed by a meaningful and short container/service name. If a service/container controls other services, it is designated by a "manager" appendix. 
 
+Thus in total there are four requirements: Modality tag, database tag if applicable, name and manager tag if applicable
+
+```<modality>-<(optional) db-tag>-<name>-<(optional) manager>```
+
 ### Examples
 
 MRI scanner control container:
-```mri-scan-manager```
+```mri-<scan>-manager```
 
 Database for MRI records:
-```mri-db-records```
+```mri-db-<records>```
 
 A specific MRI reconstruction:
-```mri-cartesian-reco```
+```mri-<cartesian-reco>```
 
 
 # Description of Entities
