@@ -5,8 +5,7 @@ Endpoint: ```POST /```
 Payload:
 ```
 {
-"seq": {
-  "id": "#"
+"seq": { "id": "#"
   "parameters": {
    "name": "value"
   }
