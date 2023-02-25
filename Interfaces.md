@@ -149,7 +149,7 @@ Endpoints:
 * ```GET /list```: returns a list of all devices
 * ```GET /<deviceID>```: returns single device
 
-# MRI Sequence Manager
+## MRI Sequence Manager
 
 **Endpoints**:
 * ```GET /list```: returns list of modifiable sequences (sequence with parameters)
@@ -157,7 +157,7 @@ Endpoints:
 * ```GET /compile```: Compile sequence (generate .seq file), parameter definition in record as payload
 * ```POST /upload```: Upload .seq file with ```compiled=True``` flag
 
-# Exam Manager
+## Exam Manager
 
 **Endpoints**:
 * ```GET /exam/<examID>```: return exam with ```<examID>```
