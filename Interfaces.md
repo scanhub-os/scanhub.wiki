@@ -29,31 +29,40 @@ This chapter defines all interfaces of the ScanHub platform to communicate with 
 }
 ```
 
-**Response:** 
+**Response:** ```201``` 
 ```
-201 CREATED
+CREATED
 {
    "planId": "recordId",
 }
 ```
 
 
-## Acquisition Control
+## Start Record
 
-**Endpoint:** ```POST /```
+**Endpoint:** ```POST /start-record```
 
 **Payload:**
 ```
 {
-   "id": "#",
-   "command": "start/stop"
-}
+  "id": "string",
+  "sequence": {
+    "id": "string",
+    "parameters": {}
+  },
+  "device": {
+    "id": "string"
+  },
+  "processing": {
+    "id": "string",
+    "parameters": {}
+  }
 ```
 
-**Response:**
+**Response:** ```201 OK```
 ```
-200 OK
 {
+"Record ID"
 }
 ```
 
