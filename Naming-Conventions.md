@@ -8,13 +8,13 @@ The prefix section is followed by a meaningful and short container/service name.
 ### Examples
 
 MRI scanner control container:
-_mri-scan-manager_
+```mri-scan-manager```
 
 Database for mri records:
-_mri-db-records_
+```mri-db-records```
 
 MRI reconstruction:
-_mri-cartesian-reco_
+```mri-cartesian-reco```
 
 
 # Description of Entities
