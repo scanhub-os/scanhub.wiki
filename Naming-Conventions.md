@@ -10,10 +10,10 @@ The prefix section is followed by a meaningful and short container/service name.
 MRI scanner control container:
 ```mri-scan-manager```
 
-Database for mri records:
+Database for MRI records:
 ```mri-db-records```
 
-MRI reconstruction:
+A specific MRI reconstruction:
 ```mri-cartesian-reco```
 
 
