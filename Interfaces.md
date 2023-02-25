@@ -54,7 +54,7 @@
 ```
 
 
-## 3. Acquisition Status
+## 3. Acquisition Status/Progress
 
 **Endpoint:** ```POST /```
 
@@ -73,15 +73,12 @@
 }
 ```
 
-## 4. Scan Progress
+**Endpoint:** ```GET /```
 
-**Endpoint:** ```POST /```
-
-**Payload:**
+**Request:**
 ```
 {
    "jobId": "#",
-   "progress": "value"
 }
 ```
 
@@ -89,6 +86,7 @@
 ```
 201 OK
 {
+   "progress": "value",
 }
 ```
 
