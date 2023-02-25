@@ -27,7 +27,7 @@
 
 **Response:** 
 ```
-201 OK
+201 CREATED
 {
    "planId": "recordId",
 }
@@ -48,7 +48,7 @@
 
 **Response:**
 ```
-201 OK
+200 OK
 {
 }
 ```
@@ -68,7 +68,7 @@
 
 **Response:**
 ```
-201 OK
+200 OK
 {
 }
 ```
@@ -84,13 +84,13 @@
 
 **Response:**
 ```
-201 OK
+200 OK
 {
    "progress": "value",
 }
 ```
 
-## 5. Acquisition Complete
+## 4. Acquisition Complete
 
 **Endpoint:** ```POST /```
 
@@ -107,12 +107,12 @@
 
 **Response:**
 ```
-201 OK
+201 CREATED
 {
 }
 ```
 
-## 6. Post-Processing
+## 5. Post-Processing
 
 **Endpoint:** ```POST /```
 
@@ -125,7 +125,7 @@
 
 **Response:**
 ```
-201 OK
+201 CREATED
 {
 }
 ```
