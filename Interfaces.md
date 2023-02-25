@@ -1,8 +1,8 @@
 This chapter defines all interfaces of the ScanHub platform to communicate with devices, UI's and databases.
 
-## 1. Scanner Control
+## 1. Scan Control
 
-**Endpoint:** ```POST /```
+**Endpoint:** ```POST /start-procedure```
 
 **Payload:**
 ```
