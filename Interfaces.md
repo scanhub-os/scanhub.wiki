@@ -2,7 +2,7 @@ This chapter defines all interfaces of the ScanHub platform to communicate with 
 
 # Scan Control
 
-## 1. Trigger Scan
+## Trigger Scan
 
 **Endpoint:** ```POST /start-procedure```
 
@@ -38,7 +38,7 @@ This chapter defines all interfaces of the ScanHub platform to communicate with 
 ```
 
 
-## 2. Acquisition Control
+## Acquisition Control
 
 **Endpoint:** ```POST /```
 
@@ -58,7 +58,7 @@ This chapter defines all interfaces of the ScanHub platform to communicate with 
 ```
 
 
-## 3. Acquisition Status/Progress
+## Acquisition Status/Progress
 
 **Endpoint:** ```POST /```
 
@@ -94,7 +94,7 @@ This chapter defines all interfaces of the ScanHub platform to communicate with 
 }
 ```
 
-## 4. Acquisition Complete
+## Acquisition Complete
 
 **Endpoint:** ```POST /```
 
@@ -116,7 +116,7 @@ This chapter defines all interfaces of the ScanHub platform to communicate with 
 }
 ```
 
-## 5. Post-Processing
+## Post-Processing
 
 **Endpoint:** ```POST /```
 
@@ -137,7 +137,7 @@ This chapter defines all interfaces of the ScanHub platform to communicate with 
 
 # Manager
 
-# Workflow Manager
+## Workflow Manager
 
 Endpoints:
 * ```GET /workflows/list```: returns a list of all workflows
@@ -145,13 +145,13 @@ Endpoints:
 
 # Device Manager
 
-Endpoints:
+**Endpoints**:
 * ```GET /list```: returns a list of all devices
 * ```GET /<deviceID>```: returns single device
 
 # MRI Sequence Manager
 
-Endpoints:
+**Endpoints**:
 * ```GET /list```: returns list of modifiable sequences (sequence with parameters)
 * ```GET /<sequenceID>```: return sequence with ```<sequenceID>``` that may also contain parameters
 * ```GET /compile```: Compile sequence (generate .seq file), parameter definition in record as payload
@@ -159,7 +159,7 @@ Endpoints:
 
 # Exam Manager
 
-Endpoints:
+**Endpoints**:
 * ```GET /exam/<examID>```: return exam with ```<examID>```
 * ```GET /procedure/<examID>/procedures```: return procedure with ```<procedureID>```
 * ```GET /record/<proceduresID>/records```: return record with ```<recordID>```
