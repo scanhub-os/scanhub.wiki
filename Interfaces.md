@@ -120,8 +120,8 @@ This chapter defines all interfaces of the ScanHub platform to communicate with 
 ## Workflow Manager
 
 Endpoints:
-* ```GET /workflows/list```: returns a list of all workflows
-* ```GET /workflows/<workflowID>```: returns a workflow
+* ```GET /list```: returns a list of all workflows
+* ```GET /<workflowID>```: returns a workflow
 
 
 ## Device Manager
