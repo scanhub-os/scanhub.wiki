@@ -10,6 +10,7 @@ Routing is done using the react-router-dom package with the following structure:
 * devices
 * workflows
 * dashboard
+The routing is defined in the Routes file which can be found next to index.
 
 Database queries are performed using axios and an abstract-query-client implementation.
 
@@ -22,11 +23,11 @@ Database queries are performed using axios and an abstract-query-client implemen
     * patient-list/patient-table
     * device-list/device-table
     * patient-index
-  * components: Sub-components for views, if a view is more complex, sub-components might be gathered in a sub-folder. 
+  * components: Sub-components for views, if a view is more complex, sub-components might be gathered in a sub-folder. Components can be accessed from different views or also from other components.
   * interfaces: Interface files contain ".interface" in front of the file ending ".tsx"
     * data.interface: Interfaces of all data objects like patient, device, workflow, etc.
     * component.interface: Component property interfaces
-  * client: Definition of the query client
+  * client: (Global) Definition of the query client.
     * abstract-query-client: Template
     * urls: Base urls for data queries
     * queries: Constructions of all data query services
