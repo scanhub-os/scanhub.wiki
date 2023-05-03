@@ -1,0 +1,36 @@
+# Overview of the Frontend
+
+## General Information and Technologies
+
+The frontend application is written in react-typescript. The UI/UX is designed with MUI. We aim to build the application solely based on [MUI Joy-UI](https://mui.com/joy-ui/getting-started/overview/). Only in case a certain functionality cannot be realized using Joy-UI, Material UI can be used for a temporary workaround, until the implementation is supported by Joy-UI. 
+
+Routing is done using the react-router-dom package with the following structure:
+* patients
+  * /patient-id/exam-id/procedure-id
+* devices
+* workflows
+* dashboard
+
+Database queries are performed using axios and an abstract-query-client implementation.
+
+
+## Structure
+
+* src
+  * views: All "main" views filling the whole browser window. This components are only included in the router file.
+    * dashboard
+    * patient-list/patient-table
+    * device-list/device-table
+    * patient-index
+  * components: Sub-components for views, if a view is more complex, sub-components might be gathered in a sub-folder. 
+  * interfaces: Interface files contain ".interface" in front of the file ending ".tsx"
+    * data.interface: Interfaces of all data objects like patient, device, workflow, etc.
+    * component.interface: Component property interfaces
+  * client: Definition of the query client
+    * abstract-query-client: Template
+    * urls: Base urls for data queries
+    * queries: Constructions of all data query services
+    * healthcheck: Queries to health endpoints
+  * utils: Contains general helper functions and global variables which can be shared between components/views.
+
+   
