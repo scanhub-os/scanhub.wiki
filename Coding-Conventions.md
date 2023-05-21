@@ -1,4 +1,6 @@
-# Docker Container
+# Naming Conventions
+
+## Docker Container
 
 Docker container names start with a prefix which describes the modality (e.g. mri, meg, eeg, ct, etc.) of the corresponding service/container. If a service is generic and independent of a certain modality, it is designated by the prefix "sh" for ScanHub. 
 Database container have another tag "db" which follows the modality prefix.
@@ -22,3 +24,7 @@ Database for MRI records:
 
 A specific MRI reconstruction:
 ```mri-<cartesian-reco>```
+
+
+***
+
