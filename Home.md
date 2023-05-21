@@ -2,7 +2,7 @@
 
 Here we provide some documentation of ScanHub, explain design decisions and implementations.
 
-In the sidebar you can find documentation about all the services, which contained in ScanHub.
+In the sidebar you can find documentation about all the services, which contained in ScanHub. The documentation was generated using FastAPI's Swagger UI and converting the json file to markdown using this [tool](https://swagger-markdown-ui.netlify.app).
 
 # Recommended Developer Tools
 
