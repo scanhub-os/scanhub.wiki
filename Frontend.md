@@ -1,5 +1,7 @@
 # Overview of the Frontend
 
+In addition to the ScanHub backend we are developing a user interface: [ScanHub-UI](https://github.com/brain-link/scanhub-ui)
+
 ## General Information and Technologies
 
 The frontend application is written in react-typescript. The UI/UX is designed with MUI. We aim to build the application solely based on [MUI Joy-UI](https://mui.com/joy-ui/getting-started/overview/). Only in case a certain functionality cannot be realized using Joy-UI, Material UI can be used for a temporary workaround, until the implementation is supported by Joy-UI. 
